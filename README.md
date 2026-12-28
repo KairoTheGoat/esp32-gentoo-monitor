@@ -1,6 +1,6 @@
 # esp32-gentoo-monitor
 
-Live CPU, RAM, temperature, load average and uptime dashboard for a Gentoo Linux PC, displayed on a 0.96" SPI OLED using an ESP32-S3.
+Live CPU, RAM, temperature, load average and uptime dashboard for any Linux distro, displayed on a 0.96" SPI OLED using an ESP32-S3.
 
 ## Hardware
 - ESP32-S3 DevKit (ESP32-S3-DEV-KIT-NXRX)
